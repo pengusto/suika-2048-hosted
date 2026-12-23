@@ -1,9 +1,8 @@
 # Suika 2048
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/suika-2048-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/suika-2048-light.png">
-  <img src="docs/assets/suika-2048-light.png" alt="Suika 2048 — a penguin combines illustrated fruit and number puzzle pieces." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/pengusto-banner-v2-dark.jpg">
+  <img src="readme-assets/pengusto-banner-v2-light.jpg" alt="Penguin banner for Suika 2048" width="100%">
 </picture>
 
 *AI-generated concept illustration · portfolio prototype, not a game screenshot.*
